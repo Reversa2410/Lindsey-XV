@@ -246,7 +246,7 @@ window.CONFIG = {
     videos: {
       /* >>> CUENTA DE VIDEOS <<<
          URL que da Google al publicar cuenta-videos.gs. Termina en /exec */
-      urlScript: 'https://script.google.com/macros/s/AKfycbxr4yjZ1z495nX8F4oHKfmfdFXifcQTor6PBF2hWJfiUruFESbpnjtIcJq6QaokBHVY/exec',
+      urlScript: 'https://script.google.com/macros/s/AKfycby2XzJowagHU3RGS3bOGsmq-aaIWpU9gUuIULFjaMQKBghPYc9l-oxYO_sA2LJjqSJ0/exec',
 
       maxArchivos: 5,       // cuantos videos puede mandar cada invitado de una vez
       pesoMaximoMB: 1024,   // tope por video (1 GB). Igual o menor que MAX_MB del script
@@ -279,7 +279,7 @@ window.CONFIG = {
 
       /* Segundos entre recargas automaticas, para que la galeria se vea
          crecer durante la fiesta. 0 = no recargar sola. */
-      refrescarCada: 0
+      refrescarCada: 15
     }
   },
 
